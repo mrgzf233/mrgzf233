@@ -14,3 +14,6 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+- Email: [jameskwan2013@gmail.com](mailto:jameskwan2013@gmail.com)
+- LinkedIn: [linkedin.com/in/james-k26](https://www.linkedin.com/in/james-k26/)
